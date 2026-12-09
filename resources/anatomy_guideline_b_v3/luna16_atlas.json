@@ -1,0 +1,171 @@
+{
+  "dataset": "luna16",
+  "excluded_candidates": [
+    {
+      "candidate": "Pressbooks ABDO-PELVIS-0030L",
+      "reason": "Near-duplicate upper renal level; 0020L and 0040L are more complementary.",
+      "sha256": "b07e0df623731ee41162529815c4e54f54c1f2639ac23c957da4f297815b0818"
+    },
+    {
+      "candidate": "AirRC paper Figure 1",
+      "reason": "Paper illustration is CC BY-NC-ND 4.0 and its source SeriesUID is not identified; use the independently traced CC BY dataset overlay instead.",
+      "source_url": "https://www.nature.com/articles/s41597-025-06074-6"
+    },
+    {
+      "candidate": "Horst et al. 2023 Figure 2a",
+      "reason": "Original image retrieval and panel-level license inspection did not complete; do not enable without pixel and license review.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9975526/"
+    }
+  ],
+  "figures": [
+    {
+      "anatomic_level": "central lung and hilum",
+      "atlas_id": "L_B3_AIRRC_VASCULAR",
+      "attribution": "Niu et al., AirRC Dataset, Figshare version 6; LUNA16 / LIDC-IDRI CT. Overlay constructed locally from AirRC labels on a source CT.",
+      "dimensions": [
+        1024,
+        570
+      ],
+      "enabled_for_formal_rag": true,
+      "figure_url": "https://figshare.com/articles/dataset/PVAN_data/26878867",
+      "image_type": "segmentation_overlay_axial_ct",
+      "license": "AirRC CC BY 4.0; LUNA16 CT CC BY 4.0 (LIDC-IDRI source CC BY 3.0)",
+      "license_evidence_url": "https://luna16.grand-challenge.org/Data/",
+      "mime_type": "image/png",
+      "modality": "CT",
+      "model_caption": "External AirRC teaching CT. Left: original axial CT. Right: same CT with aligned structure labels: green airway lumen, yellow airway wall, red arteries, blue veins. Unlabeled regions do not imply absence of nodules. This is not TARGET_CT.",
+      "organ": "luna16",
+      "original_caption_or_description": "Derived side-by-side native axial CT and physically aligned AirRC segmentation overlay; green airway lumen, yellow airway wall, red arteries, blue veins.",
+      "path": "data/processed/anatomy_guideline_b_v3/atlas/lung_airrc_overlay.png",
+      "plane": "axial",
+      "private_provenance": null,
+      "sha256": "60a28d7750d211c2953f155a0f2b718ffdc262775a426d3a9da644e155843d6b",
+      "source_id": "AIRRC2025_LUNA16",
+      "source_image_sha256": "f8d093f72c293599757da7872db00aab68049c299e06fbc9defac17bfe11b6b3",
+      "source_overlap_status": "verified_disjoint_from_formal_dev_independent24_and_reference_library",
+      "source_title": "AirRC Dataset and official LUNA16 source CT",
+      "source_url": "https://figshare.com/articles/dataset/PVAN_data/26878867",
+      "teaching_purpose": "Distinguish vessels and airways from small pulmonary focal findings",
+      "transformation": "native CT WL -600 WW 1500; nearest-neighbor AirRC mask resampling; fixed 65% color overlay; original and overlay side by side",
+      "visible_structures": [
+        "pulmonary arteries",
+        "pulmonary veins",
+        "airway lumen",
+        "airway wall"
+      ]
+    },
+    {
+      "anatomic_level": "pulmonary trunk and central hilum",
+      "atlas_id": "L_B3_HASHMI2017_HILUM",
+      "attribution": "Hashmi et al., Asia Ocean Journal of Nuclear Medicine and Biology 2017, Figure 1.",
+      "dimensions": [
+        698,
+        536
+      ],
+      "enabled_for_formal_rag": true,
+      "figure_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9c40/5482921/40028ea60366/AOJNMB-5-151-g001.jpg",
+      "image_type": "annotated_axial_ct",
+      "license": "CC BY 3.0",
+      "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482921/",
+      "mime_type": "image/jpeg",
+      "modality": "CT",
+      "model_caption": "External axial CT at central pulmonary-trunk level, mediastinal window: A ascending aorta, B pulmonary trunk, C descending aorta, D superior vena cava, E left main bronchus, F left pulmonary artery, G sternum, H rib. Not a peripheral small-nodule example.",
+      "organ": "luna16",
+      "original_caption_or_description": "Figure 1 labeled axial CT near the pulmonary trunk; letters A-H mark vessels, bronchus, sternum and rib.",
+      "path": "data/processed/anatomy_guideline_b_v3/atlas/lung_hilum.jpg",
+      "plane": "axial",
+      "private_provenance": {},
+      "sha256": "50b594629a4094b9fe6cad31aa6c7a3d4d5b777cf306c3d4b30d5b52deaee08b",
+      "source_id": "HASHMI2017",
+      "source_image_sha256": "50b594629a4094b9fe6cad31aa6c7a3d4d5b777cf306c3d4b30d5b52deaee08b",
+      "source_overlap_status": "not_a_project_ct",
+      "source_title": "Sectional Anatomy Quiz",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482921/",
+      "teaching_purpose": "Central vessel and airway recognition, not a peripheral nodule example",
+      "transformation": "unmodified",
+      "visible_structures": [
+        "ascending aorta",
+        "pulmonary trunk",
+        "descending aorta",
+        "superior vena cava",
+        "left main bronchus",
+        "left pulmonary artery"
+      ]
+    },
+    {
+      "anatomic_level": "multiple axial lung levels",
+      "atlas_id": "L_B3_HASHMI2020_LOBES",
+      "attribution": "Hashmi, Asia Ocean Journal of Nuclear Medicine and Biology 2020, Figure 1.",
+      "dimensions": [
+        689,
+        511
+      ],
+      "enabled_for_formal_rag": true,
+      "figure_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c83e/6994773/811654657cf5/AOJNMB-8-088-g001.jpg",
+      "image_type": "annotated_axial_ct",
+      "license": "CC BY 3.0",
+      "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6994773/",
+      "mime_type": "image/jpeg",
+      "modality": "CT",
+      "model_caption": "External four-panel axial lung-window CT teaching figure. A right upper, B right lower, C left upper, D left lower, E right middle lobe; arrows mark normal fissures. Panels show different levels, not target nodules.",
+      "organ": "luna16",
+      "original_caption_or_description": "Four axial lung-window CT panels labeled A-E for lung lobes, with arrows for normal fissures.",
+      "path": "data/processed/anatomy_guideline_b_v3/atlas/lung_lobes.jpg",
+      "plane": "axial",
+      "private_provenance": {},
+      "sha256": "6877c1d8c2a0a1612335115d121639abf923074ec53ec3fe04a68d4cd58ec873",
+      "source_id": "HASHMI2020",
+      "source_image_sha256": "6877c1d8c2a0a1612335115d121639abf923074ec53ec3fe04a68d4cd58ec873",
+      "source_overlap_status": "not_a_project_ct",
+      "source_title": "Sectional Anatomy Quiz - V",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6994773/",
+      "teaching_purpose": "Lung lobe and fissure location across axial levels",
+      "transformation": "unmodified",
+      "visible_structures": [
+        "right upper/lower/middle lobes",
+        "left upper/lower lobes",
+        "normal fissures"
+      ]
+    },
+    {
+      "anatomic_level": "secondary pulmonary lobule diagram",
+      "atlas_id": "L_B3_LOBULE_SCHEMATIC",
+      "attribution": "Van Slambrouck et al., Cells 2022, Figure 2.",
+      "dimensions": [
+        3180,
+        1744
+      ],
+      "enabled_for_formal_rag": true,
+      "figure_url": "https://mdpi-res.com/cells/cells-11-00745/article_deploy/html/images/cells-11-00745-g002.png",
+      "image_type": "schematic_anatomy",
+      "license": "CC BY 4.0",
+      "license_evidence_url": "https://www.mdpi.com/2073-4409/11/4/745",
+      "mime_type": "image/png",
+      "modality": "anatomical_drawing",
+      "model_caption": "External schematic, not CT: central bronchiole and arteriole, septal venules, interlobular septum, and alveoli. Do not infer that a target opacity is a nodule from this drawing alone.",
+      "organ": "luna16",
+      "original_caption_or_description": "Figure 2 schematic secondary pulmonary lobule with central bronchiole/arteriole and septal venules.",
+      "path": "data/processed/anatomy_guideline_b_v3/atlas/lung_schematic.png",
+      "plane": "schematic",
+      "private_provenance": {},
+      "sha256": "6c51b2f737702eb3274e5d2c682a5250bc90368fe978851e5fc933c08fce4b95",
+      "source_id": "VANSLAMBROUCK2022",
+      "source_image_sha256": "6c51b2f737702eb3274e5d2c682a5250bc90368fe978851e5fc933c08fce4b95",
+      "source_overlap_status": "not_a_project_ct",
+      "source_title": "A Focused Review on Primary Graft Dysfunction after Clinical Lung Transplantation: A Multilevel Syndrome",
+      "source_url": "https://www.mdpi.com/2073-4409/11/4/745",
+      "teaching_purpose": "Schematic normal small-airway and vessel relationships",
+      "transformation": "unmodified",
+      "visible_structures": [
+        "bronchiole",
+        "arteriole",
+        "venule",
+        "interlobular septum",
+        "alveoli"
+      ]
+    }
+  ],
+  "retrieval_policy": "Model selects one or two listed atlas IDs with at least one real axial CT; no automatic substitution.",
+  "status": "OFFLINE_FROZEN_NOT_AUTHORIZED",
+  "version": "ANATOMY_GUIDELINE_RAG_B_V3"
+}

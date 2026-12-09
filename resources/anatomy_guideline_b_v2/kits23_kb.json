@@ -1,0 +1,109 @@
+{
+  "dataset": "kits23",
+  "entries": [
+    {
+      "applicability": "Anatomical context for visible renal tissue; the drawing is schematic, not CT.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "K_ANATOMY",
+      "fixed_foundation": true,
+      "section": "Section 2; Figure 1",
+      "sha256": "5bb1acd2ad2b807e02e22234e0b2ede56252a70adb1378fb9d7f6a2c05f7983a",
+      "source_id": "MAZZIOTTI2017",
+      "source_type": "teaching_review_and_anatomy_figure",
+      "text": "Renal cortex surrounds medullary pyramids, with cortical columns extending between them. A prominent column of Bertin may project inward and look mass-like."
+    },
+    {
+      "applicability": "Visible morphology on the supplied slice, without inferring histology.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "K_MORPHOLOGY",
+      "fixed_foundation": true,
+      "section": "Detection and interpretation pitfalls",
+      "sha256": "420c40c47db7e38c80de255ea6685ba7db6e97409926601c8142c97142741569",
+      "source_id": "LEAO2019",
+      "source_type": "teaching_review",
+      "text": "A focal renal lesion may appear as local parenchymal heterogeneity, an altered contour, or a discrete internal focus; central or poorly conspicuous lesions can be overlooked on CT."
+    },
+    {
+      "applicability": "Normal variants are possibilities, not default answers.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "K_MIMICS",
+      "fixed_foundation": true,
+      "section": "Section 2, pseudotumors",
+      "sha256": "26545077751f1c61fa71a9a4ae1c4add84eccda75eeebbed8da2bf0be3947ca8",
+      "source_id": "MAZZIOTTI2017",
+      "source_type": "teaching_review_and_anatomy_figure",
+      "text": "A prominent cortical column, dromedary hump, or persistent fetal lobulation can resemble a mass. Cortical continuity and the local contour may help interpretation, but a similar appearance alone does not exclude a true lesion."
+    },
+    {
+      "applicability": "Guideline scope is further characterization; it is not a single-slice detection threshold.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "K_ACR_SCOPE",
+      "fixed_foundation": true,
+      "section": "Introduction; Discussion of Procedures, Variant 1",
+      "sha256": "ca0a69e7ae72b11980af31e6b4ac7ee25f3fafbbfbf65e9d8f1ce1d32355d04f",
+      "source_id": "ACR2020",
+      "source_type": "formal_radiology_guideline",
+      "text": "ACR guidance addresses additional imaging evaluation of an already indeterminate renal mass. Small masses may be hard to characterize on CT because partial-volume averaging can obscure enhancement assessment."
+    },
+    {
+      "applicability": "For central or subtle focal findings on an evaluable slice.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "K_CENTRAL",
+      "fixed_foundation": false,
+      "section": "Detection pitfalls; pseudotumors",
+      "sha256": "ddfdc6591805cb4ef5840a30a7ec69a1dfc3b3dc742e85c7cbaed6ca322ff3a6",
+      "source_id": "LEAO2019",
+      "source_type": "teaching_review",
+      "text": "A central renal focus can blend with the sinus or nearby parenchyma. A local difference should be considered in its surrounding anatomy rather than dismissed solely because it is near the hilum."
+    },
+    {
+      "applicability": "Description of a visible focus, not a requirement for malignancy diagnosis.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "K_CYSTIC",
+      "fixed_foundation": false,
+      "section": "Cystic and hypovascular lesion pitfalls",
+      "sha256": "908e536627fbe6cbda42a8b465da4477a9693dec5bbc7bf061b014c774eb72ad",
+      "source_id": "LEAO2019",
+      "source_type": "teaching_review",
+      "text": "Cystic appearance and low vascularity can complicate renal lesion interpretation; some hypovascular masses can resemble cysts. Their underlying nature may require information beyond one displayed slice."
+    },
+    {
+      "applicability": "Use only if the supplied image itself has a relevant visibility limit.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "K_QUALITY",
+      "fixed_foundation": false,
+      "section": "Introduction; methodological limitations",
+      "sha256": "bbcb500014cd3a85e933e740bff3142ab2f294e6b3bbb35e5a82a45ef05f097d",
+      "source_id": "LEAO2019",
+      "source_type": "teaching_review",
+      "text": "Motion, acquisition protocol, and limited conspicuity can contribute to both missed focal lesions and mischaracterization. Detection and characterization are distinct tasks."
+    }
+  ],
+  "sources": [
+    {
+      "doi": "10.1155/2017/1854027",
+      "source_id": "MAZZIOTTI2017",
+      "source_type": "teaching_review_and_anatomy_figure",
+      "title": "Imaging and Management of Incidental Renal Lesions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470004/",
+      "year": 2017
+    },
+    {
+      "doi": "10.1590/0100-3984.2018.0007",
+      "source_id": "LEAO2019",
+      "source_type": "teaching_review",
+      "title": "Common pitfalls in renal mass evaluation: a practical guide",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6696749/",
+      "year": 2019
+    },
+    {
+      "doi": "10.1016/j.jacr.2020.09.010",
+      "source_id": "ACR2020",
+      "source_type": "formal_radiology_guideline",
+      "title": "ACR Appropriateness Criteria: Indeterminate Renal Mass",
+      "url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=31",
+      "year": 2020
+    }
+  ],
+  "version": "ANATOMY_GUIDELINE_RAG_B_V2"
+}

@@ -1,0 +1,172 @@
+{
+  "dataset": "kits23",
+  "excluded_candidates": [
+    {
+      "candidate": "Pressbooks ABDO-PELVIS-0030L",
+      "reason": "Near-duplicate upper renal level; 0020L and 0040L are more complementary.",
+      "sha256": "b07e0df623731ee41162529815c4e54f54c1f2639ac23c957da4f297815b0818"
+    },
+    {
+      "candidate": "AirRC paper Figure 1",
+      "reason": "Paper illustration is CC BY-NC-ND 4.0 and its source SeriesUID is not identified; use the independently traced CC BY dataset overlay instead.",
+      "source_url": "https://www.nature.com/articles/s41597-025-06074-6"
+    },
+    {
+      "candidate": "Horst et al. 2023 Figure 2a",
+      "reason": "Original image retrieval and panel-level license inspection did not complete; do not enable without pixel and license review.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9975526/"
+    }
+  ],
+  "figures": [
+    {
+      "anatomic_level": "upper renal level",
+      "atlas_id": "K_B3_PRESSBOOKS_0020",
+      "attribution": "Brent Burbridge, University of Saskatchewan, ABDO-PELVIS-0020L.",
+      "dimensions": [
+        1526,
+        1526
+      ],
+      "enabled_for_formal_rag": true,
+      "figure_url": "https://pressbooks.pub/app/uploads/sites/3987/2022/09/ABDO-PELVIS-0020L.jpg",
+      "image_type": "annotated_axial_ct",
+      "license": "CC BY-NC-SA 4.0",
+      "license_evidence_url": "https://pressbooks.pub/undergradimaging/chapter/abdomen/",
+      "mime_type": "image/jpeg",
+      "modality": "CT",
+      "model_caption": "External labeled axial abdominal CT at upper renal level; labels identify right kidney, left kidney, pancreas, aorta, IVC, renal vein, bowel. The kidney parenchymal substructures are not individually labeled.",
+      "organ": "kits23",
+      "original_caption_or_description": "ABDO-PELVIS-0020L, labeled axial abdominal CT from the textbook Abdomen chapter.",
+      "path": "data/processed/anatomy_guideline_b_v3/atlas/kidney_normal_upper.jpg",
+      "plane": "axial",
+      "private_provenance": {},
+      "sha256": "f052a1766675e40b030b7096d4929b0ee94566164470289f5f1bb03fc9cca220",
+      "source_id": "BURBRIDGE2017",
+      "source_image_sha256": "f052a1766675e40b030b7096d4929b0ee94566164470289f5f1bb03fc9cca220",
+      "source_overlap_status": "not_a_project_ct",
+      "source_title": "Undergraduate Diagnostic Imaging Fundamentals, Chapter 17: Abdomen",
+      "source_url": "https://pressbooks.pub/undergradimaging/chapter/abdomen/",
+      "teaching_purpose": "Normal kidney and neighboring abdominal structures",
+      "transformation": "unmodified",
+      "visible_structures": [
+        "right kidney",
+        "left kidney",
+        "pancreas",
+        "aorta",
+        "IVC",
+        "renal vein",
+        "bowel"
+      ]
+    },
+    {
+      "anatomic_level": "lower renal level",
+      "atlas_id": "K_B3_PRESSBOOKS_0040",
+      "attribution": "Brent Burbridge, University of Saskatchewan, ABDO-PELVIS-0040L.",
+      "dimensions": [
+        1526,
+        1526
+      ],
+      "enabled_for_formal_rag": true,
+      "figure_url": "https://pressbooks.pub/app/uploads/sites/3987/2022/09/ABDO-PELVIS-0040L.jpg",
+      "image_type": "annotated_axial_ct",
+      "license": "CC BY-NC-SA 4.0",
+      "license_evidence_url": "https://pressbooks.pub/undergradimaging/chapter/abdomen/",
+      "mime_type": "image/jpeg",
+      "modality": "CT",
+      "model_caption": "External labeled axial abdominal CT at lower renal level; labels identify right kidney, left kidney, aorta, IVC, bowel. The kidney parenchymal substructures are not individually labeled.",
+      "organ": "kits23",
+      "original_caption_or_description": "ABDO-PELVIS-0040L, labeled axial abdominal CT from the textbook Abdomen chapter.",
+      "path": "data/processed/anatomy_guideline_b_v3/atlas/kidney_normal_lower.jpg",
+      "plane": "axial",
+      "private_provenance": {},
+      "sha256": "5c48c9a27fa736870b24d9ba7cb6ab2888e897239cc2533cb52f3a79461f4f8e",
+      "source_id": "BURBRIDGE2017",
+      "source_image_sha256": "5c48c9a27fa736870b24d9ba7cb6ab2888e897239cc2533cb52f3a79461f4f8e",
+      "source_overlap_status": "not_a_project_ct",
+      "source_title": "Undergraduate Diagnostic Imaging Fundamentals, Chapter 17: Abdomen",
+      "source_url": "https://pressbooks.pub/undergradimaging/chapter/abdomen/",
+      "teaching_purpose": "Different renal slice level and nearby bowel",
+      "transformation": "unmodified",
+      "visible_structures": [
+        "right kidney",
+        "left kidney",
+        "aorta",
+        "IVC",
+        "bowel"
+      ]
+    },
+    {
+      "anatomic_level": "renal parenchyma",
+      "atlas_id": "K_B3_COLUMN_BERTIN",
+      "attribution": "Ramanathan et al., World Journal of Radiology 2016, Figure 4B, cropped axial panel.",
+      "dimensions": [
+        235,
+        207
+      ],
+      "enabled_for_formal_rag": true,
+      "figure_url": "https://f6publishing.blob.core.windows.net/e40e0fc0-a07d-45a4-8250-bce76fe06aca/WJR-8-132-g004.jpg",
+      "image_type": "normal_variant_axial_ct",
+      "license": "CC BY-NC 4.0",
+      "license_evidence_url": "https://www.wjgnet.com/1949-8470/figures/v8/i2/132.htm",
+      "mime_type": "image/png",
+      "modality": "CT",
+      "model_caption": "External axial CT normal-variant example: the arrow indicates a hypertrophied column of Bertin in the left kidney. This is not a tumor label and does not classify the target CT.",
+      "organ": "kits23",
+      "original_caption_or_description": "Figure 4B is axial CT; the arrow points to a hypertrophied column of Bertin.",
+      "path": "data/processed/anatomy_guideline_b_v3/atlas/kidney_column_bertin.png",
+      "plane": "axial",
+      "private_provenance": {},
+      "sha256": "0fd2cfea939a3f1cdc0d66690a329798c524bc13bbbfe92abc1bf1bb52ced203",
+      "source_id": "RAMANATHAN2016",
+      "source_image_sha256": "83d714e8abbee0ef035b65fc23cf1e1f11616a0add10cda8731980f8dc197a4d",
+      "source_overlap_status": "not_a_project_ct",
+      "source_title": "Multi-modality imaging review of congenital abnormalities of kidney and upper urinary tract",
+      "source_url": "https://www.wjgnet.com/1949-8470/full/v8/i2/132.htm",
+      "teaching_purpose": "Normal cortical-column pseudomass, not a tumor example",
+      "transformation": "crop Figure 4B at x=265:500,y=0:207; PNG lossless; no annotation added",
+      "visible_structures": [
+        "hypertrophied column of Bertin",
+        "left kidney",
+        "right kidney"
+      ]
+    },
+    {
+      "anatomic_level": "schematic kidney cross-section",
+      "atlas_id": "K_B3_MAZZIOTTI_SCHEMATIC",
+      "attribution": "Mazziotti et al., BioMed Research International 2017, Figure 1.",
+      "dimensions": [
+        513,
+        752
+      ],
+      "enabled_for_formal_rag": true,
+      "figure_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8485/5470004/452a903a8691/BMRI2017-1854027.001.jpg",
+      "image_type": "schematic_anatomy",
+      "license": "Creative Commons Attribution, version not stated",
+      "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470004/",
+      "mime_type": "image/jpeg",
+      "modality": "anatomical_drawing",
+      "model_caption": "External kidney schematic, not CT: cortex, pyramid, normal and hypertrophied columns are labeled. Do not transfer diagram marks to TARGET_CT.",
+      "organ": "kits23",
+      "original_caption_or_description": "Figure 1, anatomical drawing of renal cortex, pyramids and hypertrophied column of Bertin.",
+      "path": "data/processed/anatomy_guideline_b_v3/atlas/kidney_schematic.jpg",
+      "plane": "schematic",
+      "private_provenance": {},
+      "sha256": "4be5ec263489774c656ad306971bbc7ca45be16cf94687d4f9a0d8dd0f13bf7a",
+      "source_id": "MAZZIOTTI2017",
+      "source_image_sha256": "4be5ec263489774c656ad306971bbc7ca45be16cf94687d4f9a0d8dd0f13bf7a",
+      "source_overlap_status": "not_a_project_ct",
+      "source_title": "Imaging and Management of Incidental Renal Lesions",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470004/",
+      "teaching_purpose": "Schematic relationship of renal columns and pyramids",
+      "transformation": "unmodified",
+      "visible_structures": [
+        "renal cortex",
+        "medullary pyramid",
+        "normal column",
+        "hypertrophied column"
+      ]
+    }
+  ],
+  "retrieval_policy": "Model selects one or two listed atlas IDs with at least one real axial CT; no automatic substitution.",
+  "status": "OFFLINE_FROZEN_NOT_AUTHORIZED",
+  "version": "ANATOMY_GUIDELINE_RAG_B_V3"
+}

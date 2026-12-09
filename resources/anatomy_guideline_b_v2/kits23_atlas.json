@@ -1,0 +1,23 @@
+{
+  "dataset": "kits23",
+  "figure": {
+    "atlas_id": "K_ATLAS_MAZZIOTTI_FIG1",
+    "caption": "Original Figure 1: Anatomical drawing of a hypertrophied column of Bertin (asterisk). Normal renal column (arrow); medullary pyramid (MP); renal cortex (c).",
+    "dimensions": [
+      513,
+      752
+    ],
+    "download_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8485/5470004/452a903a8691/BMRI2017-1854027.001.jpg",
+    "license": "Creative Commons Attribution (article does not state a version)",
+    "license_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470004/",
+    "mime_type": "image/jpeg",
+    "modality": "anatomical_drawing",
+    "model_caption": "ANATOMY_ATLAS (schematic, not a target CT): * = enlarged cortical column of Bertin; arrow = ordinary cortical column; MP = medullary pyramid; c = cortex. A normal-variant example, not evidence that the target image is normal.",
+    "path": "data/processed/anatomy_guideline_b_v2/kits23_mazziotti2017_figure1.jpg",
+    "plane": "schematic_longitudinal",
+    "sha256": "4be5ec263489774c656ad306971bbc7ca45be16cf94687d4f9a0d8dd0f13bf7a",
+    "source_id": "MAZZIOTTI2017",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470004/"
+  },
+  "version": "ANATOMY_GUIDELINE_RAG_B_V2"
+}

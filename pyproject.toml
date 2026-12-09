@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools==69.5.1", "wheel==0.43.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-fidelity-ser"
+version = "0.1.0"
+description = "CT reconstruction and semantic fidelity research code"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==1.26.4",
+  "Pillow==10.4.0",
+  "scipy==1.13.1",
+  "scikit-image==0.24.0",
+  "nibabel==5.3.2",
+  "SimpleITK==2.5.7",
+  "matplotlib==3.11.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3", "ruff==0.7.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

@@ -1,0 +1,23 @@
+{
+  "dataset": "luna16",
+  "figure": {
+    "atlas_id": "L_ATLAS_VANSLAMBROUCK_FIG2",
+    "caption": "Original Figure 2: schematic two-dimensional view of a secondary pulmonary lobule with central bronchiole and arteriole, septal venules, lymphatics and alveoli.",
+    "dimensions": [
+      3180,
+      1744
+    ],
+    "download_url": "https://mdpi-res.com/cells/cells-11-00745/article_deploy/html/images/cells-11-00745-g002.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://www.mdpi.com/2073-4409/11/4/745",
+    "mime_type": "image/png",
+    "modality": "anatomical_drawing",
+    "model_caption": "ANATOMY_ATLAS (schematic, not a target CT): central bronchiole and arteriole, alveoli, septal venules, interlobular septa and lymphatic channels are labeled. Normal anatomy only; do not equate the diagram with the target slice.",
+    "path": "data/processed/anatomy_guideline_b_v2/luna16_vanslambrouck2022_figure2.png",
+    "plane": "schematic_lobule",
+    "sha256": "6c51b2f737702eb3274e5d2c682a5250bc90368fe978851e5fc933c08fce4b95",
+    "source_id": "VANSLAMBROUCK2022",
+    "source_url": "https://www.mdpi.com/2073-4409/11/4/745"
+  },
+  "version": "ANATOMY_GUIDELINE_RAG_B_V2"
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "luna16",
+  "model": "gpt-6.1-terra",
+  "detail": "original",
+  "reasoning_effort": "none",
+  "temperature": 1.0,
+  "max_output_tokens": 384,
+  "store": false,
+  "repetitions": 2,
+  "low_resolution_widths": [
+    455,
+    256,
+    171,
+    128
+  ],
+  "methods": [
+    "sk_bspline5",
+    "bicubic",
+    "lanczos"
+  ],
+  "observer_ids": [
+    "No-RAG",
+    "single_task_agentic_rag_forced_v1"
+  ],
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261119,
+  "high_ssim_threshold": 0.95,
+  "reference_labels": [
+    "NoduleVisible",
+    "NoVisibleNodule",
+    "Uncertain"
+  ]
+}

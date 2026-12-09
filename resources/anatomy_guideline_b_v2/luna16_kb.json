@@ -1,0 +1,117 @@
+{
+  "dataset": "luna16",
+  "entries": [
+    {
+      "applicability": "Schematic anatomical relationships, not a patient CT example.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "L_ANATOMY",
+      "fixed_foundation": true,
+      "section": "Figure 2",
+      "sha256": "8e0b30eb996f641c26d2c95c200bab3dfd05759ebdb5c2b61218ea0e3d8a731f",
+      "source_id": "VANSLAMBROUCK2022",
+      "source_type": "anatomy_figure_in_teaching_review",
+      "text": "Within a secondary pulmonary lobule, a bronchiole and arteriole run centrally; venules lie near the interlobular septa. Alveolar structures branch from the central bronchiole."
+    },
+    {
+      "applicability": "Visual terminology for a focal opacity on the supplied slice.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "L_NODULE",
+      "fixed_foundation": true,
+      "section": "Glossary: nodule; solid and subsolid terms",
+      "sha256": "c83267f7384c98c9d9a938331365950d7f91c9e3611555afb612129c628d493e",
+      "source_id": "FLEISCHNER2024",
+      "source_type": "society_terminology_consensus",
+      "text": "A pulmonary nodule is a focal, rounded or irregular lung opacity. Solid and subsolid appearances describe CT morphology, not the underlying cause or malignancy."
+    },
+    {
+      "applicability": "Single axial slice may leave a genuine vessel-versus-nodule ambiguity.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "L_MIMICS",
+      "fixed_foundation": true,
+      "section": "Focal lung disease; nodule assessment",
+      "sha256": "b5e7e4a26023b4c624beadd090c0c56fa27804d6d9ce3e95f90cc50815cc5abc",
+      "source_id": "ABBOTT2019",
+      "source_type": "radiology_textbook_chapter",
+      "text": "A vessel seen end-on or a thin linear or pleural structure can resemble a small round focus on one axial section. Continuity across other planes can resolve some mimics when those planes are available."
+    },
+    {
+      "applicability": "Management thresholds are not detection thresholds for this image task.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "L_GUIDELINE_SCOPE",
+      "fixed_foundation": true,
+      "section": "General recommendations; CT technique",
+      "sha256": "18cbc6c8ec8e9318573c817557e07e3a6f9702b599456cd1b04a6cc33b4b1281",
+      "source_id": "FLEISCHNER2017",
+      "source_type": "formal_radiology_management_guideline",
+      "text": "Fleischner nodule management guidance recommends thin contiguous CT sections for characterizing small nodules; thicker sections increase volume averaging. Its follow-up recommendations concern management after a nodule is found."
+    },
+    {
+      "applicability": "Only if such attenuation patterns are visible in the supplied image.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "L_SUBSOLID",
+      "fixed_foundation": false,
+      "section": "Glossary: ground-glass and part-solid",
+      "sha256": "40f9e504c5918f5fc4a89c7510861ef38d39e1d6dc29a95aa63688966da75207",
+      "source_id": "FLEISCHNER2024",
+      "source_type": "society_terminology_consensus",
+      "text": "A focal ground-glass opacity is hazier than a compact solid focus, while a part-solid opacity contains both ground-glass and denser components. These are visual CT descriptions."
+    },
+    {
+      "applicability": "For a focal opacity near a fissure or pleural surface.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "L_PLEURAL",
+      "fixed_foundation": false,
+      "section": "Nodule morphology and distribution",
+      "sha256": "d416ff93b8c1d35e8953d382e0320f9bb2cbaa1e386ebbf7c6bddefaaaed3b28",
+      "source_id": "ABBOTT2019",
+      "source_type": "radiology_textbook_chapter",
+      "text": "Some small nodules abut the pleura or a fissure and can be flattened or polygonal. Adjacency to pleura does not by itself establish presence or absence of a target nodule."
+    },
+    {
+      "applicability": "A true image-based ambiguity may remain; no unseen planes are inferred.",
+      "content_kind": "original_english_source_paraphrase",
+      "entry_id": "L_LIMIT",
+      "fixed_foundation": false,
+      "section": "General recommendations; CT technique",
+      "sha256": "b4b737ea40ed650a8a83c3acfce1cde4174854903d337f4cccf3b354bad3d703",
+      "source_id": "FLEISCHNER2017",
+      "source_type": "formal_radiology_management_guideline",
+      "text": "Thin sections and multiplanar views can clarify whether an axial opacity is focal or part of a linear structure. A single displayed axial section lacks that extra geometric information."
+    }
+  ],
+  "sources": [
+    {
+      "doi": "10.3390/cells11040745",
+      "source_id": "VANSLAMBROUCK2022",
+      "source_type": "anatomy_figure_in_teaching_review",
+      "title": "A Focused Review on Primary Graft Dysfunction after Clinical Lung Transplantation: A Multilevel Syndrome",
+      "url": "https://www.mdpi.com/2073-4409/11/4/745",
+      "year": 2022
+    },
+    {
+      "doi": "10.1148/radiol.232558",
+      "source_id": "FLEISCHNER2024",
+      "source_type": "society_terminology_consensus",
+      "title": "Fleischner Society: Glossary of Terms for Thoracic Imaging",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902601/",
+      "year": 2024
+    },
+    {
+      "doi": "10.1148/radiol.2017161659",
+      "source_id": "FLEISCHNER2017",
+      "source_type": "formal_radiology_management_guideline",
+      "title": "Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images",
+      "url": "https://pubs.rsna.org/doi/10.1148/radiol.2017161659",
+      "year": 2017
+    },
+    {
+      "doi": null,
+      "source_id": "ABBOTT2019",
+      "source_type": "radiology_textbook_chapter",
+      "title": "CT Diagnosis and Management of Focal Lung Disease",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553863/",
+      "year": 2019
+    }
+  ],
+  "version": "ANATOMY_GUIDELINE_RAG_B_V2"
+}

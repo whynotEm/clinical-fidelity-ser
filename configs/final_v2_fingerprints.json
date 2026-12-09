@@ -1,0 +1,42 @@
+{
+  "kits23": {
+    "detail": "original",
+    "forced_tool_choice": {
+      "name": "retrieve_medical_evidence",
+      "type": "function"
+    },
+    "max_output_tokens": 384,
+    "model": "gpt-6.1-terra",
+    "original_scale_config_sha256": "3287ec4caa97d87e69467e9d7aeb9415f2b9943d1b64c1fb0c58d37effca96ce",
+    "original_v3_atlas_manifest_sha256": "2e4b093b9ab5ff843404c3e1ebba881814e4ce888361726e1044bc81eda813db",
+    "prompt_fingerprints_from_frozen_config": {
+      "final_schema_sha256": "7ff6702597de52a9e3065597e958519f0da38a795e989cb2cf362840893a064b",
+      "initial_sha256": "03393f55baa5837c89b01a4eebf437a6374de72f67b84c5b772d477197013fdd",
+      "tool_spec_sha256": "7c8a96bfe3cc3b51d6b55af07059b961538f57352a4f6388064eca1bebb3d9cc"
+    },
+    "published_sanitized_atlas_manifest_sha256": "2e4b093b9ab5ff843404c3e1ebba881814e4ce888361726e1044bc81eda813db",
+    "reasoning_effort": "none",
+    "store": false,
+    "temperature": 1.0
+  },
+  "luna16": {
+    "detail": "original",
+    "forced_tool_choice": {
+      "name": "retrieve_medical_evidence",
+      "type": "function"
+    },
+    "max_output_tokens": 384,
+    "model": "gpt-6.1-terra",
+    "original_scale_config_sha256": "802f22fdfb00150ec5c90da376b022e9c1c311fda706c7dea83bae8de422e11e",
+    "original_v3_atlas_manifest_sha256": "1674667d03ba74cbaaebb0cc293d5ef89ad0468fa02ea05d46f5c2bec9428111",
+    "prompt_fingerprints_from_frozen_config": {
+      "final_schema_sha256": "a1c9877a51c632aaac4b7b57974f93389532f3dd6cde07d6feade5c6a9823564",
+      "initial_sha256": "2c0ff679c8caefdd71bca97b8b519d4240e1e7e390438cd1b345749bacd56611",
+      "tool_spec_sha256": "9a1b652b28c13abb77d18e5af684d3f0672821a2c508f05c84d3742f66510f88"
+    },
+    "published_sanitized_atlas_manifest_sha256": "e10b918d939c14ae0c4a628f743cde9a48c9ca612fc346ac564faad34e59453f",
+    "reasoning_effort": "none",
+    "store": false,
+    "temperature": 1.0
+  }
+}
